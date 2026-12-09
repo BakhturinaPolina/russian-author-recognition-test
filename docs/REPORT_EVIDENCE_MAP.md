@@ -1,5 +1,7 @@
 # ART report evidence map — first-pass audit
 
+> **Follow-up (2026-12-09):** [Fixed-calibration scoring and public-release audit](FIXED_CALIBRATION_AND_RELEASE_AUDIT.md) supersedes the provisional full-sample scoring, strict corrected-score comparisons, and profession-data availability entries below. It provides verified common-scale EAP results for 908 participants and documents outstanding release gates. This file remains the record of the first-pass audit.
+
 Date: 2026-12-09. Scope: December 15 portfolio report, not final psychometric validation. Read-only review of existing sources plus independent aggregate recomputation from the committed full author/foil matrices. No models refitted. This document contains aggregate results only. The existing public data and item-level materials require a separate permissions/privacy review before report publication.
 
 ## 1. Controlling sources and sample provenance
