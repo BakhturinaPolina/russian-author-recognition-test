@@ -87,3 +87,9 @@ data/processed/art_cleaned/
 
 # Local visual QA captures (keep outside the public tip)
 reports/qa/screenshots/
+
+# Aggregate-only portfolio inputs (no participant rows)
+!reports/
+!reports/aggregate/
+!reports/aggregate/*.csv
+!reports/aggregate/*.json
