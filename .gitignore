@@ -84,3 +84,6 @@ data/processed/art_cleaned/
 
 # accidental shell-redirect artifact (pip install ... >=2.0.1); never track
 =2.0.1
+
+# Local visual QA captures (keep outside the public tip)
+reports/qa/screenshots/
