@@ -1,0 +1,82 @@
+{
+  "analysis_version": {
+    "item_calibration": "irt_item_calibration_strict_fa_article_package_2026-04-06",
+    "descriptives": "item_level_descriptives_article_package_2026-04-17",
+    "dimensionality": "dimensionality_check_strict_fa_article_package_2026-04-06",
+    "scoring": "fixed_strict_2pl_EAP_N908",
+    "repository_snapshot": "12fa895fce2d0a1e39611d6a15c3916a0a601bdf"
+  },
+  "sample": {
+    "n_full": 908,
+    "n_strict": 688,
+    "n_excluded_fa": 220,
+    "age_mean": 29.10352422907489,
+    "age_sd": 8.95525251761884,
+    "age_min": 18.0,
+    "age_max": 65.0,
+    "recruitment_start": "2020-01-14",
+    "recruitment_end": "2020-02-05"
+  },
+  "exclusion_1010_to_908": {
+    "status": "verified",
+    "source_tables": [
+      "archive/participant_demographics_eda_article_package_2026-04-06/table_age_quality_summary_pre_adult_filter.csv",
+      "archive/participant_demographics_eda_article_package_2026-04-06/table_step03_demographics_overview_key_metrics.csv"
+    ],
+    "n_post_step01": 1010,
+    "n_invalid_numeric_age": 9,
+    "n_under18_valid_age": 93,
+    "n_adults": 908,
+    "note": "9 + 93 = 102 removals; adults retained for the analytic sample."
+  },
+  "scores": {
+    "hits_mean": 52.73458149779736,
+    "hits_sd": 19.94648391728703,
+    "corrected_mean": 48.897577092511014,
+    "corrected_sd": 19.867074107523475,
+    "fa_mean": 3.8370044052863435,
+    "paired_t_907": 23.093141326849427,
+    "cohens_dz": 0.7663728118351336,
+    "strict_hits_mean": 51.46075581395349,
+    "strict_fa_mean": 1.555232558139535,
+    "strict_corrected_mean": 49.905523255813954,
+    "excl_hits_mean": 56.71818181818182,
+    "excl_fa_mean": 10.972727272727273,
+    "excl_corrected_mean": 45.74545454545454
+  },
+  "theta": {
+    "full_mean": 0.04422190957495699,
+    "full_sd": 0.9694858317193875,
+    "strict_mean": -0.0013875013152799562,
+    "strict_sd": 0.9852944636386036,
+    "humanities_diff_full": 0.636,
+    "sex_diff_full_F_minus_M": 0.189,
+    "hedges_g_humanities_full": 0.6938039703434207,
+    "hedges_g_humanities_strict": 0.7638075031554209,
+    "hedges_g_sex_full": 0.19571229802316742,
+    "hedges_g_sex_strict": 0.21187593384384326
+  },
+  "tif": {
+    "peak_theta": -0.14000000000000012,
+    "peak_information": 50.328525045142094,
+    "sem_at_peak": 0.14095902871207797
+  },
+  "dimensionality_trimmed_summary": {
+    "Items": "98",
+    "Problem pairs (zero cells)": "251",
+    "Problem pairs (%)": "5.28",
+    "Eigenvalue ratio (EV1/EV2)": "6.37",
+    "Parallel analysis n-factors": "16",
+    "1-factor variance explained (%)": "41.0",
+    "1-factor RMSR": "0.0689",
+    "RMSEA [90% CI]": "0.0537 [0.0527, 0.0547]",
+    "CFI": "0.9729",
+    "TLI": "0.9723",
+    "SRMR": "0.1155",
+    "Loadings >= 0.30 (n)": "93",
+    "Loadings >= 0.30 (%)": "94.9",
+    "Loadings < 0.20 (n)": "1",
+    "Mean loading": "0.6585"
+  },
+  "doyle_recognition_count": 897
+}

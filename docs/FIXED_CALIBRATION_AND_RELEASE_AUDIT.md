@@ -94,7 +94,7 @@ Recommendation: retain the new calculation code and aggregate audit notes, but d
 
 ## 6. Remaining methodological gates
 
-- Recover the 1,010 -> 908 exclusion ledger and document full-sample lineage.
+- ~~Recover the 1,010 -> 908 exclusion ledger~~ **Done 2026-12-14:** 9 invalid numeric ages + 93 under-18 (local demographics article package); report final updated. Full-sample lineage documentation can still be expanded in README.
 - Run a separately fitted full-N 2PL sensitivity analysis with aligned item order, compare a/b correlations and meaningful differences, and assess local dependence. The fixed-scoring exercise above is not that analysis.
 - Validate the dimensionality conclusion on full N=908; current strict evidence supports a dominant factor but residual misfit.
 - Re-run the Python entrypoint in the project environment and reproduce published aggregate outputs; consider CIs and preregistered group-analysis choices for article use.
